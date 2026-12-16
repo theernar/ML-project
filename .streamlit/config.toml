@@ -1,0 +1,30 @@
+[server]
+enableStaticServing = true
+
+[theme]
+base = "light"
+primaryColor = "#D9601F"
+backgroundColor = "#F6F8F7"
+secondaryBackgroundColor = "#E9EFEE"
+textColor = "#16323C"
+font = "JUZ40, sans-serif"
+headingFont = "JUZ40, sans-serif"
+baseRadius = "12px"
+
+[[theme.fontFaces]]
+family = "JUZ40"
+url = "app/static/JUZ40-Regular.otf"
+weight = 400
+
+[[theme.fontFaces]]
+family = "JUZ40"
+url = "app/static/JUZ40-Medium.otf"
+weight = 500
+
+[[theme.fontFaces]]
+family = "JUZ40"
+url = "app/static/JUZ40-Bold.otf"
+weight = 700
+
+[browser]
+gatherUsageStats = false
